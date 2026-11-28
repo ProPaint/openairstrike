@@ -1,7 +1,7 @@
 # Testing the PortMaster package
 
-The package has not run on a handheld yet: the maintainer has no PortMaster device. Thank you
-for trying it. Nothing here needs a terminal; everything you need to send back is in one log
+The maintainer has no PortMaster device; so far it was tested on an Anbernic RG351P (AmberELEC).
+Thank you for trying it on another one. Nothing here needs a terminal; everything you need to send back is in one log
 file.
 
 ## What you need
@@ -38,15 +38,11 @@ Each line is worth a word in your report, even "works".
 6. **In-game menu and quit.** Select or Start opens the in-game menu; quitting from it returns to
    the front end of your firmware. Select + Start should also close the game at any time.
 7. **Saves.** Finish or quit a mission, start the port again: is your progress kept?
-8. **Optional: frame rate.** Put `--fps --perf` on one line in
-   `ports/openairstrike/args.txt`, play a minute, quit. The log then has frame times every
-   5 seconds. Remove the file afterwards.
 
 ## What to send back
 
 - `ports/openairstrike/log.txt` from the run you report about (it is overwritten at each start:
-  copy it after the run). Its header names your device, firmware, screen size, glibc and the
-  libraries the game found; the game's own lines name the SDL video driver, the drawn screen
+  copy it after the run). Its first line names your firmware, device and screen size; the game's own lines name the SDL video driver, the drawn screen
   size and the GPU driver (`sdl-window: driver=... size=... vendor=... renderer=...
   version=...`). It holds no personal data beyond your firmware's folder names; look it over
   before posting.
