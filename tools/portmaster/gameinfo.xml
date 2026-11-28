@@ -1,12 +1,13 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <gameList>
   <game>
     <path>./OpenAirStrike.sh</path>
     <name>OpenAirStrike</name>
-    <desc>Open-source engine for the helicopter shooters AirStrike 3D, AirStrike 2 and AirStrike II: Gulf Thunder, played with the files of your own copy of each game.</desc>
-    <developer>DivoGames (original games), OpenAirStrike contributors (engine)</developer>
+    <desc>Top-down helicopter shooters AirStrike 3D, AirStrike 2 and AirStrike II: Gulf Thunder on an open-source engine: fly attack helicopters through dozens of missions, destroy bases and vehicles, and pick up weapon upgrades, missiles and power-ups. One or two players. Needs your own copy of the games.</desc>
+    <releasedate>20020101T000000</releasedate>
+    <developer>DivoGames</developer>
     <publisher>DivoGames</publisher>
     <genre>Action</genre>
-    <image>./openairstrike/cover.png</image>
+    <image>./openairstrike/screenshot.jpg</image>
   </game>
 </gameList>

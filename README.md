@@ -260,7 +260,7 @@ Copy `OpenAirStrike.sh` and the `openairstrike/` folder into the device's `ports
 then your game files into `ports/openairstrike/gamefiles/` (a game folder, zip or installer, as
 for the Steam Deck); the next start imports them. The launcher writes
 `ports/openairstrike/log.txt`. The package is made by `tools/portmaster/package.sh` from an
-aarch64 build; `tools/portmaster/TESTING.md` lists what a tester should try and send back.
+aarch64 build; `tools/portmaster/testing_thread.txt` is the text of PortMaster's testing thread.
 
 ## Releases
 

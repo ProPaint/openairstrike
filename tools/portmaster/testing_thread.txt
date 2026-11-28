@@ -1,0 +1,44 @@
+Instructions to install the Testing Zip:
+Drop the .zip into your Portmaster autoinstall folder and run Portmaster.
+or
+run via ssh: harbourmaster install "zip url from discord"
+
+Game Information
+Title: OpenAirStrike (AirStrike 3D, AirStrike 2, AirStrike II: Gulf Thunder)
+URL: https://github.com/ProPaint/openairstrike
+
+Instructions:
+Copy the install folder of your own Windows copy of AirStrike 3D, AirStrike 2 or Gulf Thunder (the folder with the .exe and data/) into ports/openairstrike/gamefiles/. The first start imports it, which takes a minute. Needs OpenGL ES 3 (Mali-G31/G52 yes, Mali-400/450 no).
+Please send log.txt, and say whether the text is readable at your resolution.
+
+| Button | Action |
+|--|--|
+|DPAD| Fly; move in the menus |
+|Left stick| Fly |
+|A| Fire; confirm |
+|B| Missile; back |
+|X| Use the power-up |
+|Y| Switch weapon |
+|L1| Switch missile |
+|R1| Switch missile |
+|L2| Switch power-up |
+|R2| Switch power-up |
+|Start| In-game menu |
+|Select| In-game menu |
+|Select + Start| Quit |
+
+CFW Tests:
+[x] AmberELEC (RG351P)
+[ ] dArkOS
+[ ] MuOS
+ROCKNIX
+-> [ ] Libmali
+-> [ ] Panfrost
+-> [ ] Adreno (Optional)
+[ ] Knulli
+
+Resolutions:
+[x] 480x320 (Optional)
+[ ] 640x480
+[ ] 720x720 (RGB30) (Optional)
+[ ] Higher resolutions (e.g., 1280)

@@ -31,7 +31,7 @@ start it again from Game Mode.
 
 **Linux handhelds (PortMaster).** Unzip the package into your PortMaster ports folder, put
 your game files in `openairstrike/gamefiles/` and start it from the Ports menu. If it does
-not work, please open an issue with the `log.txt` it writes (TESTING.md in the package).
+not work, please open an issue with the `log.txt` it writes.
 
 **Linux.** Needs the SDL2, OpenGL ES and EGL runtime libraries (Debian or Ubuntu:
 `sudo apt install libsdl2-2.0-0 libgles2 libegl1`). Unpack the tarball, put your games where
