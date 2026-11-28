@@ -24,8 +24,8 @@ cd $GAMEDIR
 
 > "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
-mkdir -p "$GAMEDIR/conf" "$GAMEDIR/data" "$GAMEDIR/gamefiles"
-bind_directories "$XDG_DATA_HOME/airstrike3d" "$GAMEDIR/conf"
+mkdir -p "$GAMEDIR/conf/airstrike3d" "$GAMEDIR/data" "$GAMEDIR/gamefiles"
+bind_directories "$XDG_DATA_HOME/airstrike3d" "$GAMEDIR/conf/airstrike3d"
 
 export SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig"
 export AS3D_PAK_ENTRIES="$GAMEDIR/pak_entries"
