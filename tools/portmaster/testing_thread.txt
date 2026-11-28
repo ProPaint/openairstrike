@@ -1,44 +1,40 @@
-Instructions to install the Testing Zip:
-Drop the .zip into your Portmaster autoinstall folder and run Portmaster.
-or
-run via ssh: harbourmaster install "zip url from discord"
+## OpenAirStrike (AirStrike 3D / AirStrike 2 / Gulf Thunder)
+Open-source engine for DivoGames' helicopter shooters. Source: <https://github.com/ProPaint/openairstrike>
 
-Game Information
-Title: OpenAirStrike (AirStrike 3D, AirStrike 2, AirStrike II: Gulf Thunder)
-URL: https://github.com/ProPaint/openairstrike
+**Install the testing zip**
+Drop the zip into your PortMaster `autoinstall` folder and run PortMaster, or over ssh:
+```
+harbourmaster install "zip url from discord"
+```
 
-Instructions:
-Copy the install folder of your own Windows copy of AirStrike 3D, AirStrike 2 or Gulf Thunder (the folder with the .exe and data/) into ports/openairstrike/gamefiles/. The first start imports it, which takes a minute. Needs OpenGL ES 3 (Mali-G31/G52 yes, Mali-400/450 no).
-Please send log.txt, and say whether the text is readable at your resolution.
+**Game files** (not included)
+Copy the install folder of your own Windows copy of AirStrike 3D, AirStrike 2 or Gulf Thunder (the folder with the `.exe` and `data/`) into `ports/openairstrike/gamefiles/`. The first start imports it, which takes a minute.
+Needs **OpenGL ES 3**: Mali-G31 / G52 yes, Mali-400 / 450 no.
 
-| Button | Action |
-|--|--|
-|DPAD| Fly; move in the menus |
-|Left stick| Fly |
-|A| Fire; confirm |
-|B| Missile; back |
-|X| Use the power-up |
-|Y| Switch weapon |
-|L1| Switch missile |
-|R1| Switch missile |
-|L2| Switch power-up |
-|R2| Switch power-up |
-|Start| In-game menu |
-|Select| In-game menu |
-|Select + Start| Quit |
+**Controls**
+- **D-pad / left stick**: fly, move in the menus
+- **A**: fire, confirm
+- **B**: missile, back
+- **X**: use the power-up
+- **Y**: switch weapon
+- **L1 / R1**: switch missile
+- **L2 / R2**: switch power-up
+- **Start / Select**: in-game menu
+- **Select + Start**: quit
 
-CFW Tests:
-[x] AmberELEC (RG351P)
-[ ] dArkOS
-[ ] MuOS
-ROCKNIX
--> [ ] Libmali
--> [ ] Panfrost
--> [ ] Adreno (Optional)
-[ ] Knulli
+**Please report**: your device and firmware, `log.txt` from `ports/openairstrike/`, and whether the text is readable at your resolution.
 
-Resolutions:
-[x] 480x320 (Optional)
-[ ] 640x480
-[ ] 720x720 (RGB30) (Optional)
-[ ] Higher resolutions (e.g., 1280)
+**CFW tests**
+✅ AmberELEC (RG351P)
+⬜ dArkOS
+⬜ muOS
+⬜ ROCKNIX Libmali
+⬜ ROCKNIX Panfrost
+⬜ ROCKNIX Adreno (optional)
+⬜ Knulli
+
+**Resolutions**
+✅ 480x320 (optional)
+⬜ 640x480
+⬜ 720x720 (optional)
+⬜ 1280x720 or higher
