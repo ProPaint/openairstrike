@@ -30,11 +30,11 @@ Needs **OpenGL ES 3**: Mali-G31 / G52 yes, Mali-400 / 450 no.
 ⬜ muOS
 ⬜ ROCKNIX Libmali
 ⬜ ROCKNIX Panfrost
-⬜ ROCKNIX Adreno (optional)
+✅ ROCKNIX Adreno (RP5)
 ⬜ Knulli
 
 **Resolutions**
 ✅ 480x320 (optional)
 ⬜ 640x480
 ⬜ 720x720 (optional)
-⬜ 1280x720 or higher
+✅ 1280x720 or higher
