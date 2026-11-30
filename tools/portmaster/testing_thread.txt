@@ -27,7 +27,7 @@ Needs **OpenGL ES 3**: Mali-G31 / G52 yes, Mali-400 / 450 no.
 **CFW tests**
 ✅ AmberELEC (RG351P)
 ⬜ dArkOS
-⬜ muOS
+✅ muOS (RG40XX-H)
 ⬜ ROCKNIX Libmali
 ⬜ ROCKNIX Panfrost
 ✅ ROCKNIX Adreno (RP5)
@@ -35,6 +35,6 @@ Needs **OpenGL ES 3**: Mali-G31 / G52 yes, Mali-400 / 450 no.
 
 **Resolutions**
 ✅ 480x320 (optional)
-⬜ 640x480
+✅ 640x480
 ⬜ 720x720 (optional)
 ✅ 1280x720 or higher
