@@ -533,11 +533,20 @@ private:
         if (more) notes_.push_back(std::to_string(more) + " more files that are not game files ignored.");
     }
 
+    // Inno Setup's uninstaller (unins000.exe, unins001.exe...) sits in every installed folder.
+    static bool isUninstaller(const std::string& display) {
+        const size_t slash = display.find_last_of("/\\");
+        std::string n = display.substr(slash == std::string::npos ? 0 : slash + 1);
+        for (char& ch : n) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
+        return n.size() > 9 && n.compare(0, 5, "unins") == 0 && n.compare(n.size() - 4, 4, ".exe") == 0;
+    }
+
     // ---- 3: executables give the texts
     void readExecutables() {
         int unknown = 0;
         for (Candidate& c : candidates_) {
             if (c.kind != Kind::Exe) continue;
+            if (isUninstaller(c.display)) continue; // unins000.exe of an Inno Setup install: no note
             std::vector<std::uint8_t> bytes;
             std::string err;
             bool ok;
