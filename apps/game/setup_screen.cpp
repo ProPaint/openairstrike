@@ -285,7 +285,12 @@ bool SetupScreen::waitForPress(const std::string& text) {
         return true;
     }
     const Uint32 start = SDL_GetTicks();
-    std::vector<SDL_GameController*> pads;
+    // The pads already plugged in are opened here: show() drained their device-added events
+    // while the import ran (a muOS RG40XX-H then never left this screen). Raw joystick events,
+    // so a pad without a controller mapping also counts.
+    std::vector<SDL_Joystick*> pads;
+    for (int i = 0; i < SDL_NumJoysticks(); ++i)
+        if (SDL_Joystick* j = SDL_JoystickOpen(i)) pads.push_back(j);
     bool result = false, done = false;
     while (!done) {
         draw(text);
@@ -297,12 +302,16 @@ bool SetupScreen::waitForPress(const std::string& text) {
             case SDL_WINDOWEVENT:
                 if (e.window.event == SDL_WINDOWEVENT_CLOSE) done = true;
                 break;
-            case SDL_CONTROLLERDEVICEADDED:
-                if (SDL_GameController* c = SDL_GameControllerOpen(e.cdevice.which)) pads.push_back(c);
+            case SDL_JOYDEVICEADDED:
+                if (SDL_Joystick* j = SDL_JoystickOpen(e.jdevice.which)) pads.push_back(j);
+                break;
+            case SDL_JOYHATMOTION:
+                if (!early && e.jhat.value != SDL_HAT_CENTERED) done = result = true;
                 break;
             case SDL_KEYDOWN:
                 if (!early && !e.key.repeat) done = result = true;
                 break;
+            case SDL_JOYBUTTONDOWN:
             case SDL_CONTROLLERBUTTONDOWN:
             case SDL_MOUSEBUTTONDOWN:
             case SDL_FINGERDOWN:
@@ -313,7 +322,7 @@ bool SetupScreen::waitForPress(const std::string& text) {
         }
         if (!done) SDL_Delay(30);
     }
-    for (SDL_GameController* c : pads) SDL_GameControllerClose(c);
+    for (SDL_Joystick* j : pads) SDL_JoystickClose(j);
     return result;
 }
 
